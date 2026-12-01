@@ -100,3 +100,5 @@ def get_greeting():
 
 print(get_greeting())
 
+def my_function():
+    pass
