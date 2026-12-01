@@ -98,5 +98,5 @@ print(fahrenheit_to_celsius(50))
 def get_greeting():
     return "Hello from a function"
 
-message = get_greeting()
-print(message)
+print(get_greeting())
+
