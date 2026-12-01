@@ -1,0 +1,72 @@
+import random
+
+print("Hello, World!", end=" ")
+# print("i will print on the same line.")
+
+print("I am ", 18, "years old.")
+
+print("I am", 25)
+
+carname = "Volvo"
+
+print(carname)
+
+x = "awesome"
+
+print(x)
+
+
+def myfunc():
+    global x
+    x = "fantastic"
+    print("Python is " + x)
+
+
+myfunc()
+
+print("Python is " + x)
+
+x = 1j
+
+print(type(x))
+
+x = ("apple", "banana", "cherry")
+
+print(x)
+
+x = range(6)
+print(x)
+
+x = 5
+y = 3.14
+z = "Hello"
+
+print(type(x), type(y), type(z))
+
+print(random.randrange(1, 10))
+
+a = """Lorem ipsum dolor sit amet"""
+
+print(a)
+
+a = "Hello, World!"
+print(a[1])
+
+for x in "banana":
+    print(x)
+
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+    if x == "banana":
+        break
+    print(x)
+
+
+for x in range(6):
+    print(x)
+    
+for x in range (2, 30, 3):
+    if x==20: break
+    print(x)
+else:
+    print("Fainally finished!")
