@@ -69,7 +69,7 @@ for x in range (2, 30, 3):
     if x==20: break
     print(x)
 else:
-    print("Fainally finished!")
+    print("Finally finished!")
 
 adj=["red","big","tasty"]
 fruits=["apple","banana","cherry"]
@@ -114,3 +114,11 @@ def my_function(fname, lname):
     print(fname + " " + lname)
     
 my_function("Emil", "Refsnes")
+
+def my_function(name = "friend"):
+    print("Hello",name)
+    
+my_function("Emil")
+my_function("Tobias")
+my_function()
+my_function("Linus")
